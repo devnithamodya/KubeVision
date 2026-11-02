@@ -6,8 +6,23 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
+    path: Assets/Scenes/MainMenu.unity
+    guid: 2379743aeab1bcf48bcfac17d3ccb12f
+  - enabled: 1
+    path: Assets/Scenes/Module_1_Architecture.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Module_2_Pods.unity
+    guid: e337e4e646c7b374397e86d757b64cd8
+  - enabled: 1
+    path: Assets/Scenes/Module_3_Deployments.unity
+    guid: fe38b449259293740a32a6888bf36514
+  - enabled: 1
+    path: Assets/Scenes/Module_4_Services.unity
+    guid: 7c31430a7e4bd4e44af979809a82fcf3
+  - enabled: 1
+    path: Assets/Scenes/Module_5_Storage.unity
+    guid: f1129f4fd1e8b1f4a9b5d6e62c2dfcaa
   m_configObjects:
     UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: db669923cb1f0a548bcceb9a43109870, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
